@@ -1,10 +1,10 @@
-[list] page 1: 30 cards · 219 pages · 6561 packages announced
+[list] page 1: 30 cards · 219 pages · 6562 packages announced
 [list] 3/3 pages · 120 packages
-[import] 120 packages listed · 7404 already stored · 1 to fetch
+[import] 120 packages listed · 7405 already stored · 1 to fetch
 [import] dedupe against 30378 known questions
-[import] done: {'packages': 1, 'questions': 60, 'duplicates': 0, 'failed': 0, 'empty': 0, 'images': 4, 'missing': 0}
-[import] sample → data/turnirlar/sample.json (5585 bytes)
-packages 7405 questions 388448 shards 51 bytes 112417867
+[import] done: {'packages': 1, 'questions': 24, 'duplicates': 0, 'failed': 0, 'empty': 0, 'images': 0, 'missing': 0}
+[import] sample → data/turnirlar/sample.json (5319 bytes)
+packages 7406 questions 388472 shards 52 bytes 112424849
   {"id": 906457, "source_id": 6457, "title": "Draje-3", "questions": 36, "rounds": 3, "date": "16.04.2024", "section": "", "origin": "Got Questions", "url": "https://turnirlar.uz/savollar/paket/6457", "images": 1, "shard":
   {"id": 906146, "source_id": 6146, "title": "Sibir ligasi. IV tur", "questions": 36, "rounds": 1, "date": "23.02.2025", "section": "", "origin": "IQGA", "url": "https://turnirlar.uz/savollar/paket/6146", "images": 1, "sha
   {"id": 906529, "source_id": 6529, "title": "OVSCH. 3-bosqich", "questions": 36, "rounds": 3, "date": "17.02.2026", "section": "", "origin": "Got Questions", "url": "https://turnirlar.uz/savollar/paket/6529", "images": 4,

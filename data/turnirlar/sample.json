@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-11-30T16:06:23+00:00",
+ "generated_at": "2026-12-07T16:10:18+00:00",
  "listed_packages": [
+  {
+   "source_id": 7802,
+   "title": "Ayollar ligasi uchun savollar",
+   "questions": 24,
+   "rounds": 2,
+   "date": "24.10.2026",
+   "section": "",
+   "authors": [
+    "Tazabay Yuldashev Niyetbay uli"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
   {
    "source_id": 7801,
    "title": "O‘zbekiston chempionati – 2026",
@@ -192,51 +204,39 @@
    "section": "",
    "authors": [],
    "origin": "Got Questions"
-  },
-  {
-   "source_id": 6525,
-   "title": "Cheksizlik kubogi. V bosqich: Aql toshi",
-   "questions": 36,
-   "rounds": 1,
-   "date": "24.02.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
   }
  ],
  "questions": [
   {
-   "id": 900559940,
-   "question_id": 559940,
-   "package_id": 907801,
+   "id": 900560001,
+   "question_id": 560001,
+   "package_id": 907802,
    "index": 1,
    "round": 1,
-   "text": "Sergeyning yozishicha, IKSda havoni aralashtirib turuvchi ko‘plab ventilyatorlar ishlagani sababli doimiy ravishda shovqin. Taqqoslash uchun, yerdan ko‘tarilayotgan samolyotning shovqini 100-110 detsibel bo‘lsa, IKSda doimiy 67 — 69 detsibel shovqin eshitiladi. Shu sababli uxlash paytida IKSda ko‘pchilik quloqchinlardan foydalanishadi.\nSavol: Sergeyning kasbini toping.",
-   "answer": "Kosmonavt. / Astronavt.",
-   "comment": "Sergey Ryazanskiy rossiyalik kosmonavt. IKS esa Xalqaro kosmik stansiya. Vaznsizlik holatida konveksiya bo‘lmaydi, shuning uchun havo harorati va kislorod miqdorini stansiyaning hamma joyida bir xil ushlab turish uchun ventilyatorlar zarur ekan.",
-   "accepted": [
-    "Astronavt."
-   ],
+   "text": "Mirshakar Fayzulloyev intervyu olishda Uning qanchalik muhimligi haqida shunday deydi: «Uning asosiy vazifasi inson o‘zini begona oldida xavfsiz his qilishi va o‘zini mehmondek tutmasligiga yordam berishtir».\nSavol: Uni ikki so‘zda yozib bering.",
+   "answer": "Birinchi savol.",
+   "comment": "Podkastlarda ham xuddi intervyulardek ilk savolning qanday qo‘yilishi muhim hisoblanadi. Birinchi savol mehmon o‘z uyidagidek xavfsizlikda his qilishga yordam beradigan bo‘lishi maqsadga muvofiqdir.",
    "sources": [
-    "Сергей Рязанский “Можно ли забить гвоздь в космосе и другие вопросы о космонавтике”, 107-bet"
+    "https://youtu.be/9tvGz8dIDg0?t=865"
    ],
-   "likes": 2,
-   "created_at": 1795910400
+   "authors": [
+    "Tazabay Yuldashev Niyetbay uli"
+   ],
+   "created_at": 1792800000
   }
  ],
  "fields": [
-  "accepted",
   "answer",
+  "authors",
   "comment",
   "created_at",
   "id",
   "index",
-  "likes",
   "package_id",
   "question_id",
   "round",
   "sources",
   "text"
  ],
- "average_bytes": 942
+ "average_bytes": 710
 }
