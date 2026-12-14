@@ -1,6 +1,43 @@
 {
- "generated_at": "2026-12-07T16:10:18+00:00",
+ "generated_at": "2026-12-14T21:30:59+00:00",
  "listed_packages": [
+  {
+   "source_id": 7805,
+   "title": "Talabalar_viloyati_Qashqadaryo_10.12.2026. Qishki mavsum.",
+   "questions": 24,
+   "rounds": 2,
+   "date": "10.12.2026",
+   "section": "",
+   "authors": [
+    "Abror Rahimov",
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
+  {
+   "source_id": 7804,
+   "title": "IIV kubogi savollari 07.12.2026",
+   "questions": 24,
+   "rounds": 2,
+   "date": "07.12.2026",
+   "section": "",
+   "authors": [
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
+  {
+   "source_id": 7803,
+   "title": "Ayollar ligasi 2-tur 14.11.2026",
+   "questions": 24,
+   "rounds": 2,
+   "date": "14.11.2026",
+   "section": "",
+   "authors": [
+    "Bohodir Anorov Qobiljon o‘g‘li"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
   {
    "source_id": 7802,
    "title": "Ayollar ligasi uchun savollar",
@@ -174,55 +211,66 @@
    "section": "",
    "authors": [],
    "origin": "Got Questions"
-  },
-  {
-   "source_id": 6529,
-   "title": "OVSCH. 3-bosqich",
-   "questions": 36,
-   "rounds": 3,
-   "date": "17.02.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
-  },
-  {
-   "source_id": 6528,
-   "title": "«Obormot» III ochiq maktab intellektual o‘yinlar festivali",
-   "questions": 60,
-   "rounds": 5,
-   "date": "25.01.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
-  },
-  {
-   "source_id": 6526,
-   "title": "Simply White: Onemiya",
-   "questions": 36,
-   "rounds": 3,
-   "date": "21.03.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
   }
  ],
  "questions": [
   {
-   "id": 900560001,
-   "question_id": 560001,
-   "package_id": 907802,
+   "id": 900560049,
+   "question_id": 560049,
+   "package_id": 907804,
    "index": 1,
    "round": 1,
-   "text": "Mirshakar Fayzulloyev intervyu olishda Uning qanchalik muhimligi haqida shunday deydi: «Uning asosiy vazifasi inson o‘zini begona oldida xavfsiz his qilishi va o‘zini mehmondek tutmasligiga yordam berishtir».\nSavol: Uni ikki so‘zda yozib bering.",
-   "answer": "Birinchi savol.",
-   "comment": "Podkastlarda ham xuddi intervyulardek ilk savolning qanday qo‘yilishi muhim hisoblanadi. Birinchi savol mehmon o‘z uyidagidek xavfsizlikda his qilishga yordam beradigan bo‘lishi maqsadga muvofiqdir.",
+   "text": "Aktyor Sohib Abbosxon Amerikaga ko‘chib o‘tgach hayotini noldan boshlagani haqida aytar ekan Uni tilga oladi. Qadim rus xalqida hammomlar U vazifasini ham bajargan.\nSavol: Uni toping.",
+   "answer": "Tug‘uruqxona.",
+   "comment": "Aktyor yangi davlatda hayotni go‘yoki tug‘uruqxonadan boshlagandek bolganini bo‘lganini aytadi. Qadim rusda ayollar tug‘ruq jarayonini hammomda o‘tkazishgan.",
    "sources": [
-    "https://youtu.be/9tvGz8dIDg0?t=865"
+    "https://youtu.be/MpAgQBXrXhk?si=cekulTIdv5SSw9Mz 06:30 daqiqadan boshlab",
+    "https://lady.mail.ru/article/546752-kirpichi-masla-i-banya-kak-rozhali-…",
+    "https://youtu.be/MpAgQBXrXhk?si=cekulTIdv5SSw9Mz",
+    "https://lady.mail.ru/article/546752-kirpichi-masla-i-banya-kak-rozhali-zhenshiny-v-dre/"
    ],
    "authors": [
-    "Tazabay Yuldashev Niyetbay uli"
+    "Behruz Berdalov Ahmad o‘g‘li"
    ],
-   "created_at": 1792800000
+   "created_at": 1796601600
+  },
+  {
+   "id": 900560025,
+   "question_id": 560025,
+   "package_id": 907803,
+   "index": 1,
+   "round": 1,
+   "text": "Koinotni o‘rganuvchi olimlar galaktika va galaktika markazidagi ulkan qora o‘ra haqidagi ma’lumotlar borasida aniq to‘xtamga kela olishmayapti. Bu haqida gapirgan olim IKS va IGREK paradoksini tilga oladi.\nSavol: IKS va IGREK o‘rnidagi bir xil harfdan boshlanuvchi so‘zlarni toping.",
+   "answer": "Tovuq va tuxum.",
+   "comment": "Galaktika yoki galaktika markazidagi qora o‘ra orasidan qaysi biri qadimiyroq ekanligini hozircha hal qilishmagan, xuddi «Tovuq oldin paydo bo‘lganmi yoki tuxum» savoli kabi.",
+   "sources": [
+    "https://www.youtube.com/watch?v=7vWJr3V30-A"
+   ],
+   "authors": [
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "created_at": 1794614400
+  },
+  {
+   "id": 900560073,
+   "question_id": 560073,
+   "package_id": 907805,
+   "index": 1,
+   "round": 1,
+   "text": "Savolda bir so‘z boshqa so‘zga almashgan.\nWikimarafon loyihasi jamoasining Qashqadaryoga tashrifi haqidagi e’lonida: «Bizni kutib oling, Qashqadaryo deyiladi».\nSavol: Matnda bir so‘z bilan almashgan omonim so‘zni yozib bering.",
+   "answer": "Qarshi.",
+   "comment": "E’londa «Bizni Qarshi oling, Qashqadaryo deyiladi». Bu orqali Qashqadaryoga markazi Qarshiga, ham kutib olish ma’nosidagi qarshi olish ma’nosini berishgan.",
+   "sources": [
+    "https://t.me/WikiMarafon/628"
+   ],
+   "authors": [
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "editors": [
+    "Abror Rahimov",
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "created_at": 1796860800
   }
  ],
  "fields": [
@@ -230,6 +278,7 @@
   "authors",
   "comment",
   "created_at",
+  "editors",
   "id",
   "index",
   "package_id",
@@ -238,5 +287,5 @@
   "sources",
   "text"
  ],
- "average_bytes": 710
+ "average_bytes": 761
 }
