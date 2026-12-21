@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-14T21:30:59+00:00",
+ "generated_at": "2026-12-21T12:17:29+00:00",
  "listed_packages": [
+  {
+   "source_id": 7811,
+   "title": "Navoiy viloyati savollari",
+   "questions": 24,
+   "rounds": 2,
+   "date": "10.12.2026",
+   "section": "",
+   "authors": [
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
+  {
+   "source_id": 7810,
+   "title": "Konstitutsiya kubogi 05.12.2026",
+   "questions": 36,
+   "rounds": 3,
+   "date": "05.12.2026",
+   "section": "",
+   "authors": [],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
+  {
+   "source_id": 7809,
+   "title": "Intellektual olimpiada finali uchun savollar",
+   "questions": 48,
+   "rounds": 4,
+   "date": "16.12.2026",
+   "section": "",
+   "authors": [
+    "Azamat Qobilov Adiljanovich"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
+  {
+   "source_id": 7806,
+   "title": "Ayollar ligasi 08.11.2025",
+   "questions": 24,
+   "rounds": 2,
+   "date": "08.11.2025",
+   "section": "",
+   "authors": [
+    "Tazabay Yuldashev Niyetbay uli"
+   ],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
   {
    "source_id": 7805,
    "title": "Talabalar_viloyati_Qashqadaryo_10.12.2026. Qishki mavsum.",
@@ -171,121 +217,103 @@
    "section": "",
    "authors": [],
    "origin": "Got Questions"
-  },
-  {
-   "source_id": 6534,
-   "title": "KVRM bo‘yicha Sankt-Peterburg chempionatining ikkinchi kuni",
-   "questions": 44,
-   "rounds": 3,
-   "date": "21.01.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
-  },
-  {
-   "source_id": 6533,
-   "title": "«Taras kubogi – 2025» ochiq yoshlar intellektual turniri",
-   "questions": 30,
-   "rounds": 2,
-   "date": "06.12.2025",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
-  },
-  {
-   "source_id": 6532,
-   "title": "All I Want For Christmas 2026",
-   "questions": 36,
-   "rounds": 3,
-   "date": "26.01.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
-  },
-  {
-   "source_id": 6531,
-   "title": "Sankt-Peterburg KVRM chempionatining birinchi kuni",
-   "questions": 45,
-   "rounds": 3,
-   "date": "15.11.2025",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
   }
  ],
  "questions": [
   {
-   "id": 900560049,
-   "question_id": 560049,
-   "package_id": 907804,
+   "id": 900560263,
+   "question_id": 560263,
+   "package_id": 907811,
    "index": 1,
    "round": 1,
-   "text": "Aktyor Sohib Abbosxon Amerikaga ko‘chib o‘tgach hayotini noldan boshlagani haqida aytar ekan Uni tilga oladi. Qadim rus xalqida hammomlar U vazifasini ham bajargan.\nSavol: Uni toping.",
-   "answer": "Tug‘uruqxona.",
-   "comment": "Aktyor yangi davlatda hayotni go‘yoki tug‘uruqxonadan boshlagandek bolganini bo‘lganini aytadi. Qadim rusda ayollar tug‘ruq jarayonini hammomda o‘tkazishgan.",
+   "text": "O‘zbekiston Respublikasi Konstitutsiyasining 52-moddasiga muvofiq ularning sha’ni va qadr-qimmati himoya qilinib, kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qilinadi. Parda Tursunning «U» nomli romanida bosh qahramon Elmurod obrazida o‘zbek ziyolisining hayot yo‘li tasvirlangan.\nSavol: U o‘rnidagi so‘zni toping.",
+   "answer": "O‘qituvchi.",
+   "comment": "Bosh Qomusimizning 52-moddasida o‘qituvchilar huquqlari haqida so‘z boradi. Parda Tursunning «O‘qituvchi» romani mashhur.",
    "sources": [
-    "https://youtu.be/MpAgQBXrXhk?si=cekulTIdv5SSw9Mz 06:30 daqiqadan boshlab",
-    "https://lady.mail.ru/article/546752-kirpichi-masla-i-banya-kak-rozhali-…",
-    "https://youtu.be/MpAgQBXrXhk?si=cekulTIdv5SSw9Mz",
-    "https://lady.mail.ru/article/546752-kirpichi-masla-i-banya-kak-rozhali-zhenshiny-v-dre/"
+    "https://constitution.uz/uploads/constitution_oz.pdf",
+    "https://www.ziyouz.com/portal-haqida/xarita/o-zbek-ziyolilari/parda-tur…",
+    "https://www.ziyouz.com/portal-haqida/xarita/o-zbek-ziyolilari/parda-tursun-1909-1957n"
    ],
    "authors": [
-    "Behruz Berdalov Ahmad o‘g‘li"
-   ],
-   "created_at": 1796601600
-  },
-  {
-   "id": 900560025,
-   "question_id": 560025,
-   "package_id": 907803,
-   "index": 1,
-   "round": 1,
-   "text": "Koinotni o‘rganuvchi olimlar galaktika va galaktika markazidagi ulkan qora o‘ra haqidagi ma’lumotlar borasida aniq to‘xtamga kela olishmayapti. Bu haqida gapirgan olim IKS va IGREK paradoksini tilga oladi.\nSavol: IKS va IGREK o‘rnidagi bir xil harfdan boshlanuvchi so‘zlarni toping.",
-   "answer": "Tovuq va tuxum.",
-   "comment": "Galaktika yoki galaktika markazidagi qora o‘ra orasidan qaysi biri qadimiyroq ekanligini hozircha hal qilishmagan, xuddi «Tovuq oldin paydo bo‘lganmi yoki tuxum» savoli kabi.",
-   "sources": [
-    "https://www.youtube.com/watch?v=7vWJr3V30-A"
-   ],
-   "authors": [
-    "Behruz Berdalov Ahmad o‘g‘li"
-   ],
-   "created_at": 1794614400
-  },
-  {
-   "id": 900560073,
-   "question_id": 560073,
-   "package_id": 907805,
-   "index": 1,
-   "round": 1,
-   "text": "Savolda bir so‘z boshqa so‘zga almashgan.\nWikimarafon loyihasi jamoasining Qashqadaryoga tashrifi haqidagi e’lonida: «Bizni kutib oling, Qashqadaryo deyiladi».\nSavol: Matnda bir so‘z bilan almashgan omonim so‘zni yozib bering.",
-   "answer": "Qarshi.",
-   "comment": "E’londa «Bizni Qarshi oling, Qashqadaryo deyiladi». Bu orqali Qashqadaryoga markazi Qarshiga, ham kutib olish ma’nosidagi qarshi olish ma’nosini berishgan.",
-   "sources": [
-    "https://t.me/WikiMarafon/628"
-   ],
-   "authors": [
-    "Behruz Berdalov Ahmad o‘g‘li"
-   ],
-   "editors": [
-    "Abror Rahimov",
     "Behruz Berdalov Ahmad o‘g‘li"
    ],
    "created_at": 1796860800
+  },
+  {
+   "id": 900560177,
+   "question_id": 560177,
+   "package_id": 907809,
+   "index": 1,
+   "round": 1,
+   "text": "2016-yilda o‘z faoliyatini boshlagan «Avtoradio» radiostansiyasi yaqinda avtomobillar uchun stikerlar ishlab chiqardi. Stikerda «Avtoradio» nomidagi Ular alohida rangda yozilgan edi.\nSavol: Ularning har ikkisini yozib bering.",
+   "answer": "«i» va «o» harflari.",
+   "comment": "10 yillik yubiley munosabati bilan stikerda «Avtoradio» so‘zidagi «i» va «o» harflari boshqa rangda yozilib, «10» soniga ishora qilingan. Intellektual olimpiadani ham qisqartirib IO deyish mumkin.",
+   "sources": [
+    "https://www.instagram.com/avtoradio.uz",
+    "https://avtoradio.uz/"
+   ],
+   "authors": [
+    "Alisher Orifjonov Qodirjon o‘g‘li"
+   ],
+   "likes": 1,
+   "created_at": 1797379200
+  },
+  {
+   "id": 900560098,
+   "question_id": 560098,
+   "package_id": 907806,
+   "index": 2,
+   "round": 1,
+   "text": "Diqqat, savol matnida U ikki so‘zni almashtirib keladi.\n«Majong» o‘yini dunyoda ommalashib borgan davrda kompaniyalarning Hindistonga bo‘lgan e’tibori kuchayib ketadi. Chunki «Majong» o‘yini uchun asosiy xomashyo U hisoblanadi.\nSavol: Qaysi davlat nomining tarjimasida U mavjud?",
+   "answer": "Kot-d’Ivuar.",
+   "comment": "Majong stol o‘yini bo‘lib, o‘yinda ishlatiluvchi toshlar fil suyagidan tayyorlanishi sababli majong o‘yinini ishlab chiqaruvchi kompaniyalarning Hindistondagi fillarga qiziqishi ortib ketadi. Kot-d’Ivuar davlati nomi «fil suyagi qirg‘og‘i» deya tarjima qilinadi.",
+   "sources": [
+    "http://www.vpodarki.ru/history.php",
+    "https://uz.wikipedia.org/wiki/Kot-d‘Ivuar",
+    "https://uz.wikipedia.org/wiki/Kot-dʼIvuar"
+   ],
+   "authors": [
+    "Behruz Berdalov Ahmad o‘g‘li"
+   ],
+   "created_at": 1762560000
+  },
+  {
+   "id": 900560225,
+   "question_id": 560225,
+   "package_id": 907810,
+   "index": 1,
+   "round": 1,
+   "text": "emas:\nIlk Rim tangalarida Adolat ma’budasi Yustitsiya qilich va tarozi bilan, ammo Usiz tasvirlangan. 1494-yilda Bazelda Sebastian Brantning «Ahmoqlar kemasi» satirasi chop etilgan. Undagi gravyurada masxaraboz Yustitsiyaga Uni taqib qo‘yayotgani tasvirlangan.\nSavol: U nima?",
+   "answer": "Ko‘z bog‘ichi. / Ko‘zini bog‘lagan latta; bog‘ich.",
+   "comment": "Satirada ko‘zi bog‘langan Adolat atrofdagi adolatsizlikni ko‘rmaydi, degan kinoya bo‘lgan. Keyinchalik bu detal sudning xolisligi ramziga aylangan. Bernda o‘rnatilgan haykal Hans Gyeng asari. Gravyura ba’zan Albrext Dyurerga nisbat beriladi.",
+   "accepted": [
+    "Ko‘zini bog‘lagan latta; bog‘ich."
+   ],
+   "sources": [
+    "https://documents.law.yale.edu/representing-justice/fool-blindfolding-j…",
+    "https://en.wikipedia.org/wiki/Lady_Justice",
+    "https://documents.law.yale.edu/representing-justice/fool-blindfolding-justice"
+   ],
+   "authors": [
+    "Maqsud O‘roqov"
+   ],
+   "created_at": 1796428800
   }
  ],
  "fields": [
+  "accepted",
   "answer",
   "authors",
   "comment",
   "created_at",
-  "editors",
   "id",
   "index",
+  "likes",
   "package_id",
   "question_id",
   "round",
   "sources",
   "text"
  ],
- "average_bytes": 761
+ "average_bytes": 882
 }
