@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-21T12:17:29+00:00",
+ "generated_at": "2026-12-28T13:39:05+00:00",
  "listed_packages": [
+  {
+   "source_id": 7812,
+   "title": "Ayollar ligasi 3-tur 19.12.2026",
+   "questions": 24,
+   "rounds": 2,
+   "date": "19.12.2026",
+   "section": "",
+   "authors": [],
+   "origin": "Foydalanuvchilar yuborgan savollar"
+  },
   {
    "source_id": 7811,
    "title": "Navoiy viloyati savollari",
@@ -55,8 +65,7 @@
    "date": "10.12.2026",
    "section": "",
    "authors": [
-    "Abror Rahimov",
-    "Behruz Berdalov Ahmad o‘g‘li"
+    "Abror Rahimov"
    ],
    "origin": "Foydalanuvchilar yuborgan savollar"
   },
@@ -207,113 +216,41 @@
    "section": "",
    "authors": [],
    "origin": "Got Questions"
-  },
-  {
-   "source_id": 6538,
-   "title": "KVRM bo‘yicha ChSPbning uchinchi kuni",
-   "questions": 44,
-   "rounds": 3,
-   "date": "22.03.2026",
-   "section": "",
-   "authors": [],
-   "origin": "Got Questions"
   }
  ],
  "questions": [
   {
-   "id": 900560263,
-   "question_id": 560263,
-   "package_id": 907811,
+   "id": 900560287,
+   "question_id": 560287,
+   "package_id": 907812,
    "index": 1,
    "round": 1,
-   "text": "O‘zbekiston Respublikasi Konstitutsiyasining 52-moddasiga muvofiq ularning sha’ni va qadr-qimmati himoya qilinib, kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qilinadi. Parda Tursunning «U» nomli romanida bosh qahramon Elmurod obrazida o‘zbek ziyolisining hayot yo‘li tasvirlangan.\nSavol: U o‘rnidagi so‘zni toping.",
-   "answer": "O‘qituvchi.",
-   "comment": "Bosh Qomusimizning 52-moddasida o‘qituvchilar huquqlari haqida so‘z boradi. Parda Tursunning «O‘qituvchi» romani mashhur.",
+   "text": "Zamonaviy genetikada DNK zanjirining ma’lum bir qismini aniq kesib olish va unga o‘zgartirish kiritish imkonini beruvchi «CRISPR-Cas9» (Krispr-Kas to‘qqiz) texnologiyasi «Molekulyar IKS» deb ataladi. Qadimiy e’tiqodlarga ko‘ra, IKS insonlar o‘rtasidagi do‘stlik va rishtalarni uzib qo‘yishi mumkin deb hisoblangan.\nSavol: IKS o‘rnidagi buyumni yozib bering.",
+   "answer": "Qaychi.",
+   "comment": "CRISPR tizimi DNKning kerakli qismini xuddi qaychi kabi aniq kesib olgani uchun uni fanda «molekulyar qaychi» deb atashadi. Qaychi va pichoq kabi kesuvchi asboblarni tekinga sovg‘a qilish munosabatlarni kesadi degan irimlar mavjud.",
    "sources": [
-    "https://constitution.uz/uploads/constitution_oz.pdf",
-    "https://www.ziyouz.com/portal-haqida/xarita/o-zbek-ziyolilari/parda-tur…",
-    "https://www.ziyouz.com/portal-haqida/xarita/o-zbek-ziyolilari/parda-tursun-1909-1957n"
+    "https://ru.wikipedia.org/wiki/CRISPR",
+    "https://www.google.com/search?q=https://en.wikipedia.org/wiki/Superstit…",
+    "https://www.google.com/search?q=https://en.wikipedia.org/wiki/Superstitions_about_knives"
    ],
    "authors": [
     "Behruz Berdalov Ahmad o‘g‘li"
    ],
-   "created_at": 1796860800
-  },
-  {
-   "id": 900560177,
-   "question_id": 560177,
-   "package_id": 907809,
-   "index": 1,
-   "round": 1,
-   "text": "2016-yilda o‘z faoliyatini boshlagan «Avtoradio» radiostansiyasi yaqinda avtomobillar uchun stikerlar ishlab chiqardi. Stikerda «Avtoradio» nomidagi Ular alohida rangda yozilgan edi.\nSavol: Ularning har ikkisini yozib bering.",
-   "answer": "«i» va «o» harflari.",
-   "comment": "10 yillik yubiley munosabati bilan stikerda «Avtoradio» so‘zidagi «i» va «o» harflari boshqa rangda yozilib, «10» soniga ishora qilingan. Intellektual olimpiadani ham qisqartirib IO deyish mumkin.",
-   "sources": [
-    "https://www.instagram.com/avtoradio.uz",
-    "https://avtoradio.uz/"
-   ],
-   "authors": [
-    "Alisher Orifjonov Qodirjon o‘g‘li"
-   ],
-   "likes": 1,
-   "created_at": 1797379200
-  },
-  {
-   "id": 900560098,
-   "question_id": 560098,
-   "package_id": 907806,
-   "index": 2,
-   "round": 1,
-   "text": "Diqqat, savol matnida U ikki so‘zni almashtirib keladi.\n«Majong» o‘yini dunyoda ommalashib borgan davrda kompaniyalarning Hindistonga bo‘lgan e’tibori kuchayib ketadi. Chunki «Majong» o‘yini uchun asosiy xomashyo U hisoblanadi.\nSavol: Qaysi davlat nomining tarjimasida U mavjud?",
-   "answer": "Kot-d’Ivuar.",
-   "comment": "Majong stol o‘yini bo‘lib, o‘yinda ishlatiluvchi toshlar fil suyagidan tayyorlanishi sababli majong o‘yinini ishlab chiqaruvchi kompaniyalarning Hindistondagi fillarga qiziqishi ortib ketadi. Kot-d’Ivuar davlati nomi «fil suyagi qirg‘og‘i» deya tarjima qilinadi.",
-   "sources": [
-    "http://www.vpodarki.ru/history.php",
-    "https://uz.wikipedia.org/wiki/Kot-d‘Ivuar",
-    "https://uz.wikipedia.org/wiki/Kot-dʼIvuar"
-   ],
-   "authors": [
-    "Behruz Berdalov Ahmad o‘g‘li"
-   ],
-   "created_at": 1762560000
-  },
-  {
-   "id": 900560225,
-   "question_id": 560225,
-   "package_id": 907810,
-   "index": 1,
-   "round": 1,
-   "text": "emas:\nIlk Rim tangalarida Adolat ma’budasi Yustitsiya qilich va tarozi bilan, ammo Usiz tasvirlangan. 1494-yilda Bazelda Sebastian Brantning «Ahmoqlar kemasi» satirasi chop etilgan. Undagi gravyurada masxaraboz Yustitsiyaga Uni taqib qo‘yayotgani tasvirlangan.\nSavol: U nima?",
-   "answer": "Ko‘z bog‘ichi. / Ko‘zini bog‘lagan latta; bog‘ich.",
-   "comment": "Satirada ko‘zi bog‘langan Adolat atrofdagi adolatsizlikni ko‘rmaydi, degan kinoya bo‘lgan. Keyinchalik bu detal sudning xolisligi ramziga aylangan. Bernda o‘rnatilgan haykal Hans Gyeng asari. Gravyura ba’zan Albrext Dyurerga nisbat beriladi.",
-   "accepted": [
-    "Ko‘zini bog‘lagan latta; bog‘ich."
-   ],
-   "sources": [
-    "https://documents.law.yale.edu/representing-justice/fool-blindfolding-j…",
-    "https://en.wikipedia.org/wiki/Lady_Justice",
-    "https://documents.law.yale.edu/representing-justice/fool-blindfolding-justice"
-   ],
-   "authors": [
-    "Maqsud O‘roqov"
-   ],
-   "created_at": 1796428800
+   "created_at": 1797638400
   }
  ],
  "fields": [
-  "accepted",
   "answer",
   "authors",
   "comment",
   "created_at",
   "id",
   "index",
-  "likes",
   "package_id",
   "question_id",
   "round",
   "sources",
   "text"
  ],
- "average_bytes": 882
+ "average_bytes": 1015
 }
